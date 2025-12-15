@@ -23,7 +23,7 @@ os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 SPACE_SIZE = 30  # 空间大小
 MAX_VELOCITY = 3.0  # 最大速度
 COLLISION_THRESHOLD = 3  # 碰撞阈值
-MAX_STEPS = 300 # 每回合最大步数
+MAX_STEPS = 1024 # 每回合最大步数
 TARGET_COUNT = 1  # 需要找到的目标数量
 
 # ============= PPO参数 =============
@@ -33,7 +33,7 @@ EPSILON = 0.2  # PPO裁剪参数
 LEARNING_RATE = 3e-4
 BATCH_SIZE = 64
 EPOCHS = 10
-NUM_EPISODES =300
+NUM_EPISODES =1000
 
 
 # ============= PPO神经网络 =============

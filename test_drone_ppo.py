@@ -18,9 +18,9 @@ os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 SPACE_SIZE = 30
 MAX_VELOCITY = 3.0
 MAX_ACCELERATION = 1.5
-COLLISION_THRESHOLD = 3.0
-MAX_STEPS =1000
-TARGET_COUNT = 1
+COLLISION_THRESHOLD = 4.0
+MAX_STEPS =300
+TARGET_COUNT = 5
 
 
 # ============= PPO神经网络（与训练程序相同）=============
@@ -156,8 +156,8 @@ class DroneEnvironment:
                 # reward += 200  # 完成任务额外奖励
                 done = True
             else:
-                # self.target_pos = self._random_position()
-                self.target_pos = np.array([0.0, 0.0, 0.0])
+                 self.target_pos = self._random_position()
+                # self.target_pos = np.array([0.0, 0.0, 0.0])
         elif COLLISION_THRESHOLD < current_distance < COLLISION_THRESHOLD * 2 :
             reward += 5  # 接近目标奖励
 
